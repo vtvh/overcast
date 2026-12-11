@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Trang Tử Tâm Đắc</title>
+    <link>https://archive.org/details/trang-tu-tam-dac</link>
+    <description>Audio from archive.org/details/trang-tu-tam-dac</description>
+    <language>vi</language>
+    <itunes:image href="https://archive.org/download/trang-tu-tam-dac/__ia_thumb.jpg"/>
+    <itunes:type>serial</itunes:type>
+    <item>
+      <title>Tập 1</title>
+      <guid isPermaLink="false">trang-tu-tam-dac-1</guid>
+      <pubDate>Sat, 16 Mar 2019 00:01:00 +0000</pubDate>
+      <enclosure url="https://archive.org/download/trang-tu-tam-dac/1.mp3" type="audio/mpeg" length="33030144"/>
+      <itunes:episode>1</itunes:episode>
+    </item>
+    <item>
+      <title>Tập 2</title>
+      <guid isPermaLink="false">trang-tu-tam-dac-2</guid>
+      <pubDate>Sat, 16 Mar 2019 00:02:00 +0000</pubDate>
+      <enclosure url="https://archive.org/download/trang-tu-tam-dac/2.mp3" type="audio/mpeg" length="27577548"/>
+      <itunes:episode>2</itunes:episode>
+    </item>
+    <item>
+      <title>Tập 3</title>
+      <guid isPermaLink="false">trang-tu-tam-dac-3</guid>
+      <pubDate>Sat, 16 Mar 2019 00:03:00 +0000</pubDate>
+      <enclosure url="https://archive.org/download/trang-tu-tam-dac/3.mp3" type="audio/mpeg" length="28835840"/>
+      <itunes:episode>3</itunes:episode>
+    </item>
+    <item>
+      <title>Tập 4</title>
+      <guid isPermaLink="false">trang-tu-tam-dac-4</guid>
+      <pubDate>Sat, 16 Mar 2019 00:04:00 +0000</pubDate>
+      <enclosure url="https://archive.org/download/trang-tu-tam-dac/4.mp3" type="audio/mpeg" length="28521267"/>
+      <itunes:episode>4</itunes:episode>
+    </item>
+    <item>
+      <title>Tập 5</title>
+      <guid isPermaLink="false">trang-tu-tam-dac-5</guid>
+      <pubDate>Sat, 16 Mar 2019 00:05:00 +0000</pubDate>
+      <enclosure url="https://archive.org/download/trang-tu-tam-dac/5.mp3" type="audio/mpeg" length="24746393"/>
+      <itunes:episode>5</itunes:episode>
+    </item>
+    <item>
+      <title>Tập 6</title>
+      <guid isPermaLink="false">trang-tu-tam-dac-6</guid>
+      <pubDate>Sat, 16 Mar 2019 00:06:00 +0000</pubDate>
+      <enclosure url="https://archive.org/download/trang-tu-tam-dac/6.mp3" type="audio/mpeg" length="28416409"/>
+      <itunes:episode>6</itunes:episode>
+    </item>
+    <item>
+      <title>Tập 7</title>
+      <guid isPermaLink="false">trang-tu-tam-dac-7</guid>
+      <pubDate>Sat, 16 Mar 2019 00:07:00 +0000</pubDate>
+      <enclosure url="https://archive.org/download/trang-tu-tam-dac/7.mp3" type="audio/mpeg" length="46976204"/>
+      <itunes:episode>7</itunes:episode>
+    </item>
+    <item>
+      <title>Tập 8</title>
+      <guid isPermaLink="false">trang-tu-tam-dac-8</guid>
+      <pubDate>Sat, 16 Mar 2019 00:08:00 +0000</pubDate>
+      <enclosure url="https://archive.org/download/trang-tu-tam-dac/8.mp3" type="audio/mpeg" length="54630809"/>
+      <itunes:episode>8</itunes:episode>
+    </item>
+  </channel>
+</rss>
