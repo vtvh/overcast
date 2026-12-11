@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Liễu Phàm Tứ Huấn</title>
+    <link>https://archive.org/details/lieu-pham-tu-huan-v2.sna</link>
+    <description>Liễu Phàm Tứ Huấn - Vương Liễu Phàm (audiobook from archive.org)</description>
+    <language>vi</language>
+    <itunes:author>Vương Liễu Phàm</itunes:author>
+    <itunes:image href="https://archive.org/download/lieu-pham-tu-huan-v2.sna/beX1oDQl.jpg"/>
+    <itunes:type>serial</itunes:type>
+    <item>
+      <title>01. C01 - Liễu Phàm Tứ Huấn</title>
+      <guid isPermaLink="false">lieu-pham-tu-huan-v2.sna-01</guid>
+      <pubDate>Sat, 19 Jan 2019 12:40:27 +0000</pubDate>
+      <enclosure url="https://archive.org/download/lieu-pham-tu-huan-v2.sna/01.%20C01_LieuPhamTuHuan_Het.mp3" type="audio/mpeg" length="116601037"/>
+      <itunes:duration>7281</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+    </item>
+  </channel>
+</rss>
